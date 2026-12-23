@@ -11,7 +11,7 @@ Cloud operations engineer based in **Dubai, UAE**. I have 3+ years of hands-on w
 
 [![CI](https://github.com/aktharbarvees09-crypto/cloud-ops-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/aktharbarvees09-crypto/cloud-ops-lab/actions/workflows/ci.yml)
 
-Five hands-on labs with runbooks, tested by GitHub Actions on every commit:
+Six hands-on labs with runbooks, tested by GitHub Actions on every commit:
 
 | Lab | What it shows |
 |-----|---------------|
@@ -20,6 +20,7 @@ Five hands-on labs with runbooks, tested by GitHub Actions on every commit:
 | 03 – Terraform on AWS | VPC, EC2 web tier, encrypted S3 backups and CloudWatch alarms, built from reusable modules |
 | 04 – Ansible patching | Rolling OS patches with VMware snapshots, health checks and a snapshot rollback playbook |
 | 05 – Ops scripts | Bash health checks and Python backup verification, with pytest tests |
+| 06 – LLM log summarizer | Python tool that redacts secrets from logs, asks a local LLM (Ollama) for an incident summary and validates the JSON |
 
 ## 🧰 Skills
 
