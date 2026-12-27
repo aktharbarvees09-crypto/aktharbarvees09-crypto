@@ -11,7 +11,7 @@ Cloud operations engineer based in **Dubai, UAE**. I have 3+ years of hands-on w
 
 [![CI](https://github.com/aktharbarvees09-crypto/cloud-ops-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/aktharbarvees09-crypto/cloud-ops-lab/actions/workflows/ci.yml)
 
-Seven hands-on labs with runbooks, tested by GitHub Actions on every commit:
+Ten hands-on labs with runbooks, tested by GitHub Actions on every commit:
 
 | Lab | What it shows |
 |-----|---------------|
@@ -22,6 +22,9 @@ Seven hands-on labs with runbooks, tested by GitHub Actions on every commit:
 | 05 – Ops scripts | Bash health checks and Python backup verification, with pytest tests |
 | 06 – LLM log summarizer | Python tool that redacts secrets from logs, asks a local LLM (Ollama) for an incident summary and validates the JSON |
 | 07 – GPU monitoring | NVIDIA GPU health check and Prometheus exporter, 8 tested alerts, Grafana dashboard and runbook |
+| 08 – Zabbix monitoring | Zabbix 7.0 set up through its API: Linux template, application health check and an alert proven to fire and clear |
+| 09 – Backup and DR | Encrypted PostgreSQL backups with checksums, restore drills that verify every row, RTO/RPO, disaster recovery tests |
+| 10 – Linux storage | LVM online growth while in use, snapshot rollback, NFS with root_squash, iSCSI with CHAP, storage health check |
 
 ## 🗂️ More projects
 
