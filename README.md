@@ -11,7 +11,7 @@ Cloud operations engineer based in **Dubai, UAE**. I have 3+ years of hands-on w
 
 [![CI](https://github.com/aktharbarvees09-crypto/cloud-ops-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/aktharbarvees09-crypto/cloud-ops-lab/actions/workflows/ci.yml)
 
-Twelve hands-on labs with runbooks, tested by GitHub Actions on every commit:
+Thirteen hands-on labs with runbooks, tested by GitHub Actions on every commit:
 
 | Lab | What it shows |
 |-----|---------------|
@@ -25,6 +25,7 @@ Twelve hands-on labs with runbooks, tested by GitHub Actions on every commit:
 | 08 – Zabbix monitoring | Zabbix 7.0 set up through its API: Linux template, application health check and an alert proven to fire and clear |
 | 09 – Backup and DR | Encrypted PostgreSQL backups with checksums, restore drills that verify every row, RTO/RPO, disaster recovery tests |
 | 10 – Linux storage | LVM online growth while in use, snapshot rollback, NFS with root_squash, iSCSI with CHAP, storage health check |
+| 11 – Windows Server | PowerShell for Active Directory users, groups and OUs (Pester-tested) and a security baseline proven on Windows Server 2025 |
 | 12 – Azure DevOps | Azure Pipelines with approvals and blue-green slot swaps (0 failed requests in tests), Azure Policy, ARM template, KQL alerts |
 | 13 – ELK logging | Elasticsearch, Logstash, Kibana and Filebeat 9.6: Nginx and Linux logs parsed into fields, dashboard, error-spike alert |
 
